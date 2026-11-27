@@ -5,7 +5,7 @@ interface Paper {
   id: string;
   title: string;
   coauthors?: string;
-  status: "working" | "published" | "submitted";
+  status: "jmp" | "wip" | "working" | "published" | "submitted";
   year: string;
   abstract: string;
   tags: string[];
@@ -17,7 +17,7 @@ const papers: Paper[] = [
   {
     id: "1",
     title: "Separations without Unemployment: the Escape Margin across Local Labor Markets",
-    status: "working",
+    status: "jmp",
     abstract:
       "This paper studies job search across geography and occupations. Using matched employer-employee data for Denmark (1995-2019), I document that worker flows decline sharply with both geographic and occupational distance. I extend a spatial search framework by introducing an occupational dimension: job offers are characterized by a triple of location, occupation, and wage, and offer arrival rates decline with distance in each dimension. I estimate a structural model of on- and off-the-job search that separates the role of offer arrival rates from workers' acceptance decisions. In the model, frictions limit workers' mobility across labor market segments. I use the framework to evaluate how these frictions shape unemployment rates and wage growth across local labor markets.",
     tags: ["Labor Economics", "Spatial Economics", "Occupational Mobility"],
@@ -28,7 +28,7 @@ const papers: Paper[] = [
     id: "2",
     title: "Local Labor Matching",
     coauthors: "with Daniel Borowczyk-Martins and Annaig Morin",
-    status: "working",
+    status: "wip",
     abstract:
       "There are large and persistent differences in unemployment rates across local labor markets. Motivated by that observation, we study differences in matching efficiencies across local labor markets. We consider a matching function where different types of workers search for jobs with different efficiencies. We use panel data on local labor markets from the United States to estimate the matching efficiencies of the unemployed for each local labor market. We find substantial variation in matching efficiencies across markets and examine how this heterogeneity correlates with observable characteristics of local labor markets, including industrial composition, worker demographics, and urban density.",
     tags: ["Labor Economics", "Unemployment", "Matching"],
@@ -36,12 +36,16 @@ const papers: Paper[] = [
 ];
 
 const statusLabels = {
+  jmp: "Job Market Paper",
+  wip: "Work in Progress",
   working: "Working Paper",
   submitted: "Under Review",
   published: "Published",
 };
 
 const statusStyles = {
+  jmp: "bg-accent/10 text-accent",
+  wip: "bg-secondary text-secondary-foreground",
   working: "bg-accent/10 text-accent",
   submitted: "bg-primary/10 text-primary",
   published: "bg-green-100 text-green-700",

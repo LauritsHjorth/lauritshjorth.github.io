@@ -1,0 +1,179 @@
+\documentclass[a4paper,10pt]{article}
+
+%A Few Useful Packages
+\usepackage{marvosym}
+\usepackage{fontspec}
+% xunicode and xltxtra removed: superseded by fontspec and XeTeX-only
+% (they fail under LuaLaTeX); loading url and parskip directly instead.
+\usepackage{url,parskip}
+\RequirePackage{color,graphicx}
+\usepackage[dvipsnames]{xcolor}
+% layaureo is only needed on Overleaf; the section layout is done with
+% titlesec below, so skip it when the package is unavailable.
+\IfFileExists{layaureo.sty}{\usepackage[big]{layaureo}}{}
+\usepackage{supertabular}
+\usepackage{titlesec}
+\usepackage{microtype}
+
+%Setup hyperref package, and colours for links
+\usepackage{hyperref}
+\definecolor{linkcolour}{rgb}{0,0.2,0.6}
+\hypersetup{
+  colorlinks,
+  breaklinks,
+  urlcolor=linkcolour,
+  linkcolor=linkcolour,
+  pdftitle={Curriculum Vitae -- Laurits R{\o}mer Hjorth},
+  pdfauthor={Laurits R{\o}mer Hjorth},
+  pdfsubject={CV}
+}
+
+\usepackage{geometry}
+\geometry{
+  a4paper,
+  top=40pt,
+  bottom=45pt,
+  left=60pt,
+  right=60pt,
+}
+
+\usepackage{longtable}
+
+%FONTS
+% Fontin (OTFs live in fonts/, gitignored -- upload them to the
+% Overleaf project root to keep the Fontin look); otherwise fall
+% back to TeX Gyre Pagella so the CV compiles on Overleaf.
+\IfFontExistsTF{Fontin.otf}{%
+\defaultfontfeatures{Mapping=tex-text}
+\setmainfont[
+  SmallCapsFont = Fontin-SmallCaps.otf,
+  BoldFont      = Fontin-Bold.otf,
+  ItalicFont    = Fontin-Italic.otf
+]{Fontin.otf}%
+}{%
+  \IfFontExistsTF{TeX Gyre Pagella}{\setmainfont{TeX Gyre Pagella}}{}%
+}
+
+%CV Sections
+\titleformat{\section}{\Large\scshape\raggedright}{}{0em}{}[\titlerule]
+
+\titlespacing{\section}{0pt}{8pt}{4pt}
+
+\hyphenation{im-pre-se}
+
+\usepackage[absolute]{textpos}
+\setlength{\TPHorizModule}{30mm}
+\setlength{\TPVertModule}{\TPHorizModule}
+\textblockorigin{2mm}{0.65\paperheight}
+\setlength{\parindent}{0pt}
+
+%--------------------BEGIN DOCUMENT----------------------
+\begin{document}
+
+\pagestyle{empty}
+
+%--------------------TITLE--------------------
+\par{\centering
+  {\Huge Laurits R\o mer Hjorth}
+\medskip\par}
+
+%--------------------CONTACT--------------------
+\section{Contact Information}
+
+\begin{tabular}{rl}
+  \textsc{Address:} & Department of Economics, Copenhagen Business School \\
+  % \textsc{Phone:}   & +45 29926517 \\
+  \textsc{Email:}   & \href{mailto:lrh.eco@cbs.dk}{lrh.eco@cbs.dk} \\
+  \textsc{Web:}     & \href{https://lauritshjorth.github.io}{lauritshjorth.github.io}
+\end{tabular}
+
+%--------------------EDUCATION--------------------
+\section{Education}
+
+\begin{tabular}{p{2.5cm} p{\dimexpr\textwidth-2.5cm-4\tabcolsep\relax}}
+
+\textsc{2015--2019} & Master of Science in Economics, University of Copenhagen \\
+& Thesis: ``Dynamic residential sorting --- A register based analysis of households' willingness to pay for job density'' \\
+& \small Advisors: Bertel Schjerning \& Anders Munk-Nielsen \\
+\textsc{2013--2015} & Bachelor of Arts in Philosophy, University of Copenhagen \\
+& Thesis: ``Menneskets Fri Vilje --- Neurovidenskab og et klassisk filosofisk problem'' \\
+& \small Advisor: Jan Faye \\
+\textsc{2010--2015} & Bachelor of Science in Economics, University of Copenhagen \\
+& Thesis: ``Priselasticiteter i udenrigshandlen --- En \o konometrisk analyse af priselasticiteten for danske branchers eksport'' \\
+& \small Advisor: Heino Bohn Nielsen \\
+
+\end{tabular}
+
+%--------------------POSITIONS--------------------
+\section{Positions}
+
+\begin{tabular}{p{2.5cm} p{\dimexpr\textwidth-2.5cm-4\tabcolsep\relax}}
+
+\textsc{2023--} & PhD Fellow, Department of Economics, Copenhagen Business School \\
+\textsc{2018--2023} & Director of Data and Analytics, Mover Systems \\
+\textsc{2016--2018} & Research Assistant, Department of Economics, University of Copenhagen \\
+\textsc{2014--2016} & Socioeconomic consultant, HBS Economics \\
+
+\end{tabular}
+
+%--------------------RESEARCH STAYS--------------------
+\section{Research Stays}
+
+\begin{tabular}{p{2.5cm} p{\dimexpr\textwidth-2.5cm-4\tabcolsep\relax}}
+
+\textsc{Sep 2026} & University of Copenhagen, Department of Economics. Host: Bertel Schjerning  \\
+\textsc{May--June 2026} & Institut Polytechnique de Paris, CREST. Host: Benoît Schmutz-Bloch \\
+
+\end{tabular}
+
+%--------------------RESEARCH--------------------
+\section{Research}
+
+
+\textbf{Separations without Unemployment: The Escape Margin across Local Labor Markets}\hfill\textit{Job market paper}
+
+\begin{minipage}{0.95\textwidth}
+\small
+Unemployment rates vary widely across local labor markets. Recent work attributes these differences mainly to differences in the employment-to-unemployment (EU) transition rate rather than in the job-finding rate of the unemployed. This paper adds another channel through which job-finding affects local unemployment: when a worker receives a separation shock, she can search while still employed, turning a potential EU transition into a direct employer-to-employer (EE) move --- the escape margin of separations.
+
+I develop a structural continuous-time job search model with a notice state, estimated on matched Danish employer--employee data covering 148 labor market segments (4 regions $\times$ 37 occupations). The estimated model decomposes cross-sectional unemployment variation into separation and job-finding rates, including the escape margin. Separations remain the primary driver, but the escape margin significantly increases the importance of job-finding.
+\end{minipage}
+% TODO: add years of the presentations
+{\small\raggedright\textit{Presented at:} CREST PhD Lunch Seminar, IZA Summer School
+in Labor Economics, NHH Norwegian School of Economics, CBS Brown Bag Seminar.\par}
+
+\medskip
+
+\textbf{Local Labor Matching} \hfill \textit{Work in progress} \\
+\textit{Joint with Daniel Borowczyk-Martins and Anna\"ig Morin}
+
+
+\begin{minipage}{0.95\textwidth}
+\small
+There are large and persistent differences in unemployment rates across local labor markets. Motivated by that observation, we study differences in matching efficiencies across local labor markets. We use panel data on local labor markets from the United States to estimate the local matching efficiencies and find substantial variation. We examine how this heterogeneity correlates with observable characteristics of local labor markets, including industrial composition, worker demographics, and urban density.
+\end{minipage}
+
+%--------------------TEACHING--------------------
+\section{Teaching}
+
+\begin{tabular}{rl}
+\textsc{2024} & Teaching Assistant, Macroeconomics, Copenhagen Business School \\
+\textsc{2018} & Teaching Assistant, Advanced Microeconometrics, University of Copenhagen \\
+\textsc{2017--2023} & Teaching Assistant, Econometrics II, University of Copenhagen \\
+\end{tabular}
+
+% %--------------------REFERENCES--------------------
+% \section{References}
+
+% \begin{tabular}{p{7cm} p{7cm}}
+
+% \textbf{Anna\"ig Morin} & \textbf{Daniel Borowczyk-Martins} \\
+% Associate Professor       & Associate Professor \\
+% Department of Economics   & Department of Economics \\
+% Copenhagen Business School & Copenhagen Business School \\
+% \href{mailto:amo.eco@cbs.dk}{amo.eco@cbs.dk} &
+% \href{mailto:dbm.eco@cbs.dk}{dbm.eco@cbs.dk} \\
+
+% \end{tabular}
+
+\end{document}
