@@ -33,6 +33,16 @@ const papers: Paper[] = [
       "There are large and persistent differences in unemployment rates across local labor markets. Motivated by that observation, we study differences in matching efficiencies across local labor markets. We consider a matching function where different types of workers search for jobs with different efficiencies. We use panel data on local labor markets from the United States to estimate the matching efficiencies of the unemployed for each local labor market. We find substantial variation in matching efficiencies across markets and examine how this heterogeneity correlates with observable characteristics of local labor markets, including industrial composition, worker demographics, and urban density.",
     tags: ["Labor Economics", "Unemployment", "Matching"],
   },
+  {
+    id: "3",
+    title: "Sectorial Capacity Constraints",
+    coauthors: "with Oskar Juul",
+    status: "wip",
+    year: "2026",
+    abstract:
+      "We study how firms' reported capacity constraints shape inflation across sectors and countries. Using harmonized survey data for 24 manufacturing subsectors in 25 EU countries, we show that materials shortages are strongly positively associated with producer price inflation, while labor constraints play a much weaker role. Materials shortages transmit broadly: economy-wide shortages predict sector-level inflation even after conditioning on a segment's own constraints. Motivated by this, we build network-weighted capacity indices that aggregate suppliers' shortages using input-output tables, giving each sector a disciplined measure of upstream capacity pressure. Production networks are thus a key channel through which capacity constraints propagate into prices.",
+    tags: ["Macroeconomics", "Inflation", "Production Networks"],
+  },
 ];
 
 const statusLabels = {
