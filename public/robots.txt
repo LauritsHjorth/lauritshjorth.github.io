@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://lauritshjorth.github.io/sitemap.xml
+Sitemap: https://lauritshjorth.eu/sitemap.xml
