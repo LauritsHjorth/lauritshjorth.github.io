@@ -6,7 +6,7 @@ interface Paper {
   title: string;
   coauthors?: string;
   status: "jmp" | "wip" | "working" | "published" | "submitted";
-  year: string;
+  year?: string;
   abstract: string;
   tags: string[];
   pdf?: string;
@@ -38,7 +38,6 @@ const papers: Paper[] = [
     title: "Sectorial Capacity Constraints",
     coauthors: "with Oskar Juul",
     status: "wip",
-    year: "2026",
     abstract:
       "We study how firms' reported capacity constraints shape inflation across sectors and countries. Using harmonized survey data for 24 manufacturing subsectors in 25 EU countries, we show that materials shortages are strongly positively associated with producer price inflation, while labor constraints play a much weaker role. Materials shortages transmit broadly: economy-wide shortages predict sector-level inflation even after conditioning on a segment's own constraints. Motivated by this, we build network-weighted capacity indices that aggregate suppliers' shortages using input-output tables, giving each sector a disciplined measure of upstream capacity pressure. Production networks are thus a key channel through which capacity constraints propagate into prices.",
     tags: ["Macroeconomics", "Inflation", "Production Networks"],
